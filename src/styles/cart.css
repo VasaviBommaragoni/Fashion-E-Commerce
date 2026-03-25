@@ -1,0 +1,31 @@
+.cart-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    margin: 15px;
+    padding: 15px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.cart-item img {
+    height: 80px;
+}
+
+.cart-item h3 {
+    flex: 1;
+    margin-left: 20px;
+}
+
+.cart-item button {
+    background: #ef4444;
+    border: none;
+    padding: 8px 12px;
+    color: white;
+    border-radius: 6px;
+}
+
+.cart-item button:hover {
+    background: #dc2626;
+}
